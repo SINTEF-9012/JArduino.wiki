@@ -23,7 +23,7 @@ It is also an easy way to start with Arduino for any Java programmer!
 
 Whenever you want your Arduino application to run autonomously on the Arduino board JArduino should not be used since the Java program in not running on the board. If you want to use your Arduino to do more than analog and digital I/Os or/and some time-critical calculations based on sensors, the time delay of the communications would be a penalty.
 
-##Releases
+##Releases download
 
 [[Version 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
 
