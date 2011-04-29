@@ -2,34 +2,29 @@ Welcome to the JArduino wiki!
 
 JArduino is a Java API and an Arduino firmware which allow programming Arduino boards in Java. It makes it possible to develop advanced Arduino applications (GUI, advanced monitoring or control, etc) using only Java. To get started with JArduino, [[read the tutorial | https://github.com/ffleurey/JArduino/wiki/2-Minute-Tutorial]].
 
+![JArduino in Action](https://github.com/ffleurey/JArduino/raw/master/docs/pics/JArduino_bricks_1.JPG)
+
 ##FAQ
 
-* What JArduino is?
+### What JArduino is?
 
 A Java API which gives access to the functions of the Arduino board. It works by communicating the commands executed on the Java API to the Arduino board in real-time. It needs the Arduino board to be connected to the device/computer/phone/... running the Java program via the serial link.
 
-* What JArduino is NOT?
+### What JArduino is NOT?
 
 It is not a Java virtual machine for Arduino: the Java programs are not running on the Arduino board. The Arduino board is running the JArduino firmware which gives remote access to the functionalities of the board. The Java API uses this remote access through the serial communication.
 
-* When and why use JArduino?
+### When and why use JArduino?
 
 To enable any Java application to read values from sensors, perform digital I/Os, take inputs or command some physical devices, ... In all these case JArduino provides a very easy to use solution since you only have to import the JArduino Java library in your Java program and use it directly. 
 It is also an easy way to start with Arduino for any Java programmer!
 
-* When NOT to use JArduino?
+### When NOT to use JArduino?
 
 Whenever you want your Arduino application to run autonomously on the Arduino board JArduino should not be used since the Java program in not running on the board. If you want to use your Arduino to do more than analog and digital I/Os or/and some time-critical calculations based on sensors, the time delay of the communications would be a penalty.
-
-##News
-
-Stay tuned as more information is coming very soon!
 
 ##Releases
 
 [[Version 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
-
-
-![JArduino in Action](https://github.com/ffleurey/JArduino/raw/master/docs/pics/JArduino_bricks_1.JPG)
 
 The JArduino Team
