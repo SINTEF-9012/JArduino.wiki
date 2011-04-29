@@ -4,7 +4,7 @@ We have ported some of the examples provided by Arduino. This tutorial describes
 
 ## Step1: Extend the JArduino abstract class
 
-<pre><code>
+```java
 import org.sintef.jarduino.JArduino;
 public class Blink extends JArduino {
   //Constructor taking a String describing the serial port where the Arduino Board is connected (eg, "COM7")
@@ -12,7 +12,7 @@ public class Blink extends JArduino {
     super(port);
   }
 }
-</code></pre>
+```
 
 ## Step2: Implement the setup method
 <pre><code>
