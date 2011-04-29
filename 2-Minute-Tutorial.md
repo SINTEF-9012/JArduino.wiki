@@ -6,7 +6,10 @@ We have ported some of the examples provided by Arduino. This tutorial describes
 <pre><code>
 import org.sintef.jarduino.JArduino;
 public class Blink extends JArduino {
-
+  //Constructor taking a String describing the serial port where the Arduino Board is connected (eg, "COM7")
+  public Blink(String port) {
+    super(port);
+  }
 }
 </code></pre>
 
