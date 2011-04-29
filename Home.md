@@ -25,6 +25,12 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 
 ##Releases download
 
-[[Version 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
+Distributions of the JArduino firmware and API can be found here together with release notes.
+
+* [[Version 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
+
+##Contributing
+
+Do not hesitate to contact us if you would like to use or contribute to the JArduino project.
 
 The JArduino Team
