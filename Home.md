@@ -12,12 +12,12 @@ A Java API which gives access to the functions of the Arduino board. It works by
 
 ### What JArduino is NOT?
 
-It is not a Java virtual machine for Arduino: the Java programs are not running on the Arduino board. The Arduino board is running the JArduino firmware which gives remote access to the functionalities of the board. The Java API uses this remote access through the serial communication.
+It is not a Java virtual machine for Arduino: the **Java programs are not running on the Arduino board**. The Arduino board is running the JArduino firmware which gives remote access to the functionalities of the board. The Java API uses this remote access through the serial communication.
 
 ### When and why use JArduino?
 
 To enable any Java application to read values from sensors, perform digital I/Os, take inputs or command some physical devices, ... In all these case JArduino provides a very easy to use solution since you only have to import the JArduino Java library in your Java program and use it directly. 
-It is also an easy way to start with Arduino for any Java programmer!
+**It is also an easy way to start with Arduino for any Java programmer!**
 
 ### When NOT to use JArduino?
 
