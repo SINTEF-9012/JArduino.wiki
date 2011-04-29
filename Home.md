@@ -1,6 +1,8 @@
 Welcome to the JArduino wiki!
 
-JArduino is a Java API and an Arduino firmware which allow programming Arduino boards in Java.
+JArduino is a Java API and an Arduino firmware which allow programming Arduino boards in Java. It makes it possible to develop advanced applications (GUI, advanced monitoring or control, etc) based on Java, instead of struggling with C++ code.
+![JArduino in Action](https://github.com/ffleurey/JArduino/raw/master/docs/pics/JArduino_bricks_1.JPG)
+
 
 ##News
 
