@@ -28,6 +28,7 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
 * [[Version 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
+* [[Version 0.1.1 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.1.zip]]: Includes an "advanced" (yet very simple) example linking a service available in the cloud (Google Talk) to a concrete thing (a LED connected on the Arduino board).
 
 ##Contributing
 
