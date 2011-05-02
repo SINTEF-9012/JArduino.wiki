@@ -27,7 +27,7 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
-* [[JArduino 0.1.1 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.1.zip]]: Minor bug fix + Added an example which blinks an LED when messages are received on Google Talk.
+* [[JArduino 0.1.1 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.1.zip]]: Added an example which blinks an LED when messages are received on Google Talk.
 * [[JArduino 0.1.0 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
 
 
