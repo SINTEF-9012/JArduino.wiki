@@ -7,8 +7,6 @@ JArduino provides enumerations to properly access pins, modes, etc. For example,
   DigitalPin myPin = DigitalPin.PIN_12;
 ```
 
-JArduino relies on enumeration to describe pins, modes, etc.
-
 # (Abstract)JArduino
 
 JArduino and AbstractJarduino provide all the methods that wraps the Arduino library. You should extend JArduino to properly use the JArduino framework.
