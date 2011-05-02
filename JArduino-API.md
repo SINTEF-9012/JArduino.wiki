@@ -22,3 +22,6 @@ Using the enumeration, you can only set existing pins with exiting modes. In Ard
   pinMode(666, 667);
 ```
 which is totally evil: this will compile, but I do not dare uploading this code on my Arduino board... In other words, JArduino is safer and provides better guidance to developpers.
+
+# Observers
+TODO
