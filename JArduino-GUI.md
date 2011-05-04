@@ -1,2 +1,12 @@
 JArduino comes with a simple, yet very useful GUI, to administrate your Arduino.
 ![JArduino GUI](https://github.com/ffleurey/JArduino/raw/master/docs/pics/JArduinoGUI.jpg)
+
+This GUI is provided as part as the samples. Simply set the serial port where your Arduino board is connected, launch the main, and try the following:
+1. click on the ping button, your Arduino board should reply by a pong message
+2. plug a LED on PIN12. Then using the pinMode options, set PIN12 in the OUTPUT mode
+3. using digialWrite, send a HIGH value to PIN12. This should turn on the LED.
+
+
+The JArduino Team.
+
+
