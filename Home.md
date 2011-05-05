@@ -27,7 +27,6 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
-* JArduino 0.1.4: Available soon. We are currently integrating everything with Maven. This will facilitate the integration of third parties (like RxTx). 
 * [[JArduino 0.1.3 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.3.zip]]: Refactored the example folder structure, and added several Tone examples.
 * [[JArduino 0.1.2 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.2.zip]]: Added an example which lights up a LED when you receive a new tweet on Twitter.
 * [[JArduino 0.1.1 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.1.zip]]: Added an example which blinks an LED when messages are received on Google Talk. Also include bug fix related to issue #2.
