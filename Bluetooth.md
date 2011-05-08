@@ -4,6 +4,8 @@ The JArduino API requires to be able to communicate with the Arduino board but t
 
 [[https://github.com/ffleurey/JArduino/raw/master/docs/pics/Jarduino_Bluetooth.jpg|width=640px]]
 
+(On the picture, the USB cable  is used only for power)
+
 ## Hardware setup
 
 ### Arduino side
