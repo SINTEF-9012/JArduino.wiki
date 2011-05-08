@@ -8,7 +8,7 @@ JArduino is a Java API and an Arduino firmware which allow programming Arduino b
 
 ### What JArduino is?
 
-A Java API which gives access to the functions of the Arduino board. It works by communicating the commands executed on the Java API to the Arduino board in real-time. It needs the Arduino board to be connected to the device/computer/phone/... running the Java program via the serial link. This link can be a cable or a wireless module. For example we are experimenting with Bluetooth, [[Bluetooth|the documentation is here]]. 
+A Java API which gives access to the functions of the Arduino board. It works by communicating the commands executed on the Java API to the Arduino board in real-time. It needs the Arduino board to be connected to the device/computer/phone/... running the Java program via the serial link. This link can be a cable or a wireless module. For example we are experimenting with Bluetooth, [[the documentation is here|Bluetooth]]. 
 
 ### What JArduino is NOT?
 
