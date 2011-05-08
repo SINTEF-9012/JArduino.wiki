@@ -6,6 +6,7 @@ The JArduino API requires to be able to communicate with the Arduino board but t
 
 ### Arduino side
 The Bluetooth module is connected to the Arduino board with 4 wires:
+
 * Arduino GND <-> BlueSMiRF GND
 * Arduino 5V <-> BlueSMiRF VCC
 * Arduino TX <-> BlueSMiRF RX
@@ -26,3 +27,9 @@ From a software point of view the Bluetooth link is transparent:
 * The standard JArduino firmware  can be used on the Arduino board,
 * All the JArduino programs running with the serial cable can run without any modifications.
 
+On the Arduino side, the serial cable is replaces by the serial link with the Bluetooth module.
+
+On the PC side, you need to pair the PC with the Bluetooth module using regular Bluetooth tools. Once the device is paired, it is recognized as a serial port. Just set this serial port in your JArduino program and you're all set.
+
+--
+The JArduino team
