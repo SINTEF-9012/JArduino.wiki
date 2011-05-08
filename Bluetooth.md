@@ -21,7 +21,8 @@ On the PC which will be running the JArduino library you need to have a Bluetoot
 
 ## Software setup
 
-From a software point of view the Bluetooth link is transparent: 
+From a software point of view the Bluetooth link is transparent:
+
 * The standard JArduino firmware  can be used on the Arduino board,
 * All the JArduino programs running with the serial cable can run without any modifications.
 
