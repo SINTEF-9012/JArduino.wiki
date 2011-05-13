@@ -27,6 +27,7 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
+* [[JArduino 0.1.5 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.5.zip]]: Added a new GUI that are more user friendly and looks a lot nicer.
 * [[JArduino 0.1.4 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.4.zip]]: Added small GUI to select serial port + some bug fixes.
 * [[JArduino 0.1.3 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.3.zip]]: Refactored the example folder structure, and added several Tone examples.
 * [[JArduino 0.1.2 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.2.zip]]: Added an example which lights up a LED when you receive a new tweet on Twitter.
