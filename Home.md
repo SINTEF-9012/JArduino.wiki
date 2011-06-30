@@ -26,7 +26,7 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 ##Releases download
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
-
+* [[JArduino 0.1.7 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.7.zip]]: Updated the Advanced GUI. It is now capable of running sequences of actions instead of running them manualy one and one. Also visualistion of digital and analog writes are implemented, alowing you to use the application as a partial emulator. And lastly a code gennerator that gennerates JArduino code and Arduino code have been added. 
 * [[JArduino 0.1.6 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.6.zip]]: Fixed bug related to the GTalk sample.
 * [[JArduino 0.1.5 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.5.zip]]: Added a new GUI that are more user friendly and looks a lot nicer.
 * [[JArduino 0.1.4 | https://github.com/ffleurey/JArduino/raw/master/dist/JArduino-0.1.4.zip]]: Added small GUI to select serial port + some bug fixes.
