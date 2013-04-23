@@ -1,6 +1,6 @@
 JArduino comes with a very nice and very intuitive GUI to easily experiment your Arduino board
 
-![JArduino GUI](https://github.com/ffleurey/JArduino/raw/master/docs/pics/AdvancedGUI.jpg)
+![JArduino GUI](https://github.com/SINTEF-9012/JArduino/raw/master/docs/pics/AdvancedGUI.jpg)
 
 This GUI is provided as part as the samples. Launch the main, choose the serial port and the type of Arduino board, and enjoy!
 
