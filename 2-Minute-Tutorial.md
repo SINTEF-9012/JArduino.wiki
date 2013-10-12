@@ -40,10 +40,10 @@ One easy way to implement the logic of your component is to overide the loop met
 	@Override
 	protected void loop() {
 		// set the LED on
-		digitalWrite(DigitalPin.PIN_10, DigitalState.HIGH); 
+		digitalWrite(DigitalPin.PIN_13, DigitalState.HIGH); 
 		delay(1000); // wait for a second
 		 // set the LED off
-		digitalWrite(DigitalPin.PIN_10, DigitalState.LOW);
+		digitalWrite(DigitalPin.PIN_13, DigitalState.LOW);
 		delay(1000); // wait for a second
 	}
 ```
