@@ -27,14 +27,14 @@ Whenever you want your Arduino application to run autonomously on the Arduino bo
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
-* [[JArduino 0.1.7 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.7.zip]]: Updated the Advanced GUI. It is now capable of running sequences of actions instead of running them manualy one and one. Also visualistion of digital and analog writes are implemented, alowing you to use the application as a partial emulator. And lastly a code generator that generates JArduino code and Arduino code has been added. 
-* [[JArduino 0.1.6 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.6.zip]]: Fixed bug related to the GTalk sample.
-* [[JArduino 0.1.5 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.5.zip]]: Added a new GUI that are more user friendly and looks a lot nicer.
-* [[JArduino 0.1.4 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.4.zip]]: Added small GUI to select serial port + some bug fixes.
-* [[JArduino 0.1.3 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.3.zip]]: Refactored the example folder structure, and added several Tone examples.
-* [[JArduino 0.1.2 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.2.zip]]: Added an example which lights up a LED when you receive a new tweet on Twitter.
-* [[JArduino 0.1.1 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.1.zip]]: Added an example which blinks an LED when messages are received on Google Talk. Also include bug fix related to issue #2.
-* [[JArduino 0.1.0 | https://github.com/SINTEF-9012/JArduino/raw/master/dist/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
+* [[JArduino 0.1.7 |https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.7/JArduino-0.1.7.zip]]: Updated the Advanced GUI. It is now capable of running sequences of actions instead of running them manualy one and one. Also visualistion of digital and analog writes are implemented, alowing you to use the application as a partial emulator. And lastly a code generator that generates JArduino code and Arduino code has been added. 
+* [[JArduino 0.1.6 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.6/JArduino-0.1.6.zip]]: Fixed bug related to the GTalk sample.
+* [[JArduino 0.1.5 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.5/JArduino-0.1.5.zip]]: Added a new GUI that are more user friendly and looks a lot nicer.
+* [[JArduino 0.1.4 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.4/JArduino-0.1.4.zip]]: Added small GUI to select serial port + some bug fixes.
+* [[JArduino 0.1.3 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.3/JArduino-0.1.3.zip]]: Refactored the example folder structure, and added several Tone examples.
+* [[JArduino 0.1.2 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.2/JArduino-0.1.2.zip]]: Added an example which lights up a LED when you receive a new tweet on Twitter.
+* [[JArduino 0.1.1 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.1/JArduino-0.1.1.zip]]: Added an example which blinks an LED when messages are received on Google Talk. Also include bug fix related to issue #2.
+* [[JArduino 0.1.0 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.0/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
 
 
 ##Contributing
