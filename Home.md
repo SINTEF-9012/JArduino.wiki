@@ -4,7 +4,7 @@ JArduino is a Java API and an Arduino firmware which allow programming Arduino b
 
 ![JArduino in Action](https://github.com/SINTEF-9012/JArduino/raw/master/docs/pics/JArduino_bricks_1.JPG)
 
-##FAQ
+## FAQ
 
 ### What JArduino is?
 
@@ -23,7 +23,7 @@ To enable any Java application to read values from sensors, perform digital I/Os
 
 Whenever you want your Arduino application to run autonomously on the Arduino board JArduino should not be used since the Java program in not running on the board. If you want to use your Arduino to do more than analog and digital I/Os or/and some time-critical calculations based on sensors, the time delay of the communications could be a penalty. Basically, there is a tradeoff between the time it takes to compute something on the Arduino VS the time it take to communicate data to the Java node + to compute the same thing on the Java node. 
 
-##Releases download
+## Releases download
 
 Distributions of the JArduino firmware and API can be found here together with release notes.
 
@@ -37,7 +37,7 @@ Distributions of the JArduino firmware and API can be found here together with r
 * [[JArduino 0.1.0 | https://github.com/SINTEF-9012/JArduino/releases/download/JArduino-0.1.0/JArduino-0.1.0.zip]]: Initial revision which supports Arduino boards based on ATMega microcontrollers.
 
 
-##Contributing
+## Contributing
 
 Do not hesitate to contact us if you would like to use or contribute to the JArduino project.
 
