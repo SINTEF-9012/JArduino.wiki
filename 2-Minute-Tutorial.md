@@ -2,7 +2,7 @@
 
 We have ported some of the examples provided by Arduino. This tutorial describes how to implement the Blink example (see http://www.arduino.cc/en/Tutorial/Blink for the Arduino version) in JArduino.
 
-##Step0: Upload the JArduino firmware on your Arduino board
+## Step0: Upload the JArduino firmware on your Arduino board
 
 1. Copy the JArduino folder (located in the distribution in org.sintef.jarduino.samples/arduino) into <path to your arduino install>/libraries/
 2. Launch your Arduino environment
